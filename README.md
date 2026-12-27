@@ -62,3 +62,4 @@ Set a custom shortcut immediately, one that does not collide with the Windows sn
 Flameshot is an open source project, and Flameshot Portable 12 is a repackaging of it for Windows. Windows 10 and 11 are trademarks of Microsoft Corporation. The author of this page is not affiliated with the Flameshot developers or Microsoft.
 
 <!-- m:93360a3f34 -->
+
